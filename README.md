@@ -1,5 +1,3 @@
-<img width="1680" height="1050" alt="image" src="https://github.com/user-attachments/assets/61eafb3e-4d18-4eec-abab-db5668ad76b2" /><img width="1680" height="1050" alt="image" src="https://github.com/user-attachments/assets/c6c98a2f-265b-4359-89a0-d72e8921f9a5" /># przelicznik_pradu_przelicznik_pradu
-Program który, mierzy pomiar zużycia prądu-, zamysł utworzony z chatgpt w 2025 roku. Teraz doczekał się aktualizacji i nowego wyglądu. 
 O projekcie
 
 PRZELICZNIK PRĄDU to aplikacja komputerowa napisana w języku C++, służąca do szacowania zużycia energii elektrycznej oraz obliczania kosztów pracy urządzeń.
